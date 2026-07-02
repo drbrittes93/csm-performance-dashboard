@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel de Performance CSM</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <h1>Painel de Performance CSM</h1>
+        <p class="subtitle">Visão imediata de atendimento, onboarding, risco e produtividade</p>
+      </div>
+      <div class="update">Atualizado em <span id="updatedAt"></span></div>
+    </header>
+
+    <main>
+      <section class="cards" id="kpiCards"></section>
+
+      <section class="dashboard-row">
+        <div class="panel">
+          <h2>Status da carteira</h2>
+          <div class="status-list" id="statusSummary"></div>
+        </div>
+
+        <div class="panel">
+          <h2>Risco e implantação</h2>
+          <div class="status-list" id="riskSummary"></div>
+        </div>
+      </section>
+
+      <section class="dashboard-row">
+        <div class="panel wide">
+          <h2>Atendimento e reuniões</h2>
+          <div class="bar-chart" id="activityChart"></div>
+        </div>
+      </section>
+
+      <section class="dashboard-row">
+        <div class="panel wide">
+          <h2>Clientes críticos</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Cliente</th>
+                <th>Status</th>
+                <th>Risco</th>
+                <th>Motivo</th>
+                <th>Receita</th>
+              </tr>
+            </thead>
+            <tbody id="criticalClients"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Modelo local simples para acompanhamento de indicadores de CSM.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/supabase.min.js"></script>
+    <script src="supabase.config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
